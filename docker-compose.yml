@@ -16,7 +16,7 @@ services:
       start_period: 5s
   app:
     image: hashicorp/http-echo:1.0.0
-    command: ["-text=hello from the edge stack", "-listen=:5679"]
+    command: ["-text=hello from the edge stack", "-listen=:5678"]
     privileged: true
   cache:
     image: redis:4.0

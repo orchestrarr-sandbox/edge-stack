@@ -12,9 +12,7 @@ services:
     command: ["-text=hello from the edge stack", "-listen=:5678"]
     privileged: true
   cache:
-    image: redis:4.0.14
-    volumes:
-      - ./notes:/notes:ro
+    image: redis:4.0
     ports:
       - "6379:6379"
   db:

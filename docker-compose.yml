@@ -13,8 +13,6 @@ services:
     privileged: true
   cache:
     image: redis:4.0.14
-    volumes:
-      - ./notes:/notes:ro
     ports:
       - "6379:6379"
   db:
